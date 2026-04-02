@@ -1,0 +1,24 @@
+{
+  "name": "@mikro-orm/reproduction",
+  "private": true,
+  "description": "STI OneToOne vs ManyToOne reproduction",
+  "main": "index.js",
+  "scripts": {
+    "start": "vitest run",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@mikro-orm/core": "next",
+    "@mikro-orm/decorators": "next",
+    "@mikro-orm/sqlite": "next",
+    "reflect-metadata": "^0.2.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.8.0",
+    "vitest": "^4.1.0"
+  }
+}
